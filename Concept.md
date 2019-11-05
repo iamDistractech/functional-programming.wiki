@@ -10,5 +10,29 @@ When pressing on a profile from an image in the feed, the profile page loads wit
 ## Starting concept
 Having both ideas in mind, the second idea is something I really like. Mostly because of the possibility of combining this with the concept from the previous subject Functional Programming. 
 
-## First sketches
-// image here
+### First view
+![first view](images/ConceptSketchFirstView.png)
+
+*Main goal*
+
+All creators are seen as bubbles. The bigger the bubble, the more objects are made by this creator
+
+*Optional ideas*
+- Avatars from real pictures
+
+
+### Second view
+![](images/ConceptSketchSecondView.png)
+
+*Main goal* 
+
+In this view only one creator is chosen and the bubbles represent the amount of objects made by the creator split out into categories
+
+*Optional ideas*
+- Icons for the categories
+- Small bio about the creator 
+- Button to switch to object view  (displaying all the pictures of the objects instead of the bubbles)
+
+### Total view
+
+![](images/FirstConceptSketch.png)
