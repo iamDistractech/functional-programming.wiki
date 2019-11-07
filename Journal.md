@@ -16,3 +16,9 @@ On this day I did a lot of code work, not only for myself, but also helping othe
 My own work was mostly on the SPARQL query module I'm making to help with getting the data and transform it into something thats better to use. 
 
 I've also had some thoughts about getting external data from wikidata.org, to supplement my concept, but this is an optional thing to do. 
+
+# Day 4 - Documentation about ES6 modules
+*This day I stayed at home to focus on my own work rather than helping out others* 
+
+This day I discovered a lot about ES6 modules which I got working after reading on MDN etc. and trial and error. I have written this down into [ES6 modules](https://github.com/iSirThijs/functional-programming/wiki/esm_modules)
+
