@@ -41,6 +41,12 @@ Means not directly modifying data, but copying or returning it into a new variab
 
 Using all the smaller pure functions allows you to create new functions that use the smaller ones. The small pieces can be reused multiple times.
 
+## My thoughts about Functional Programming
+There is a use case for everything and for functional programming this isn't any different. I've already done lots of stuff in functional programming and object-oriented alike. I like both and also do not see a problem with combining them. The core principles highlighted above is something I can relate to: keeping functions pure and immutable keeps them predictable. This makes sure you don't pollute the global space or have unwanted side effects. 
+
+Thinking about composition is key here. What is it that you want to achieve? Is it better to use functional programming or an object-oriented one? or both? In the case of cleaning data fetched from the NMVW dataset, functional programming is the way to go, because passing in the same data as arguments always gives back the same result, regardless of the sate the program is in.
+
+
 # Sources
 * Jing Chen - A Brief Survey of “Programming Paradigms” 
   * https://medium.com/@jingchenjc2019/a-brief-survey-of-programming-paradigms-207543a84e2b
