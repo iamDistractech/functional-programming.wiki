@@ -6,7 +6,7 @@
 ### Getting the data
 * [Let's SPARQL](https://github.com/iSirThijs/functional-programming/wiki/data_sparql_query)
 ### Working with the data
-* [Data Play-doh](https://github.com/iSirThijs/functional-programming/wiki/data_transform.md)
+* [Data Play-doh](https://github.com/iSirThijs/functional-programming/wiki/data_transform)
 * That's some dirty data (in progress)
   
 
@@ -16,17 +16,6 @@
   * [SPARQL Module](https://github.com/iSirThijs/functional-programming/wiki/SPARQL_module)
   
 
-## Journal
-
-### Functional Programming
+## Journal Functional Programming
 * [Week 3 - Dawn of functional programming](https://github.com/iSirThijs/functional-programming/wiki/journal-week1)
 
-### Other tech-track Subjects
-* Frontend Applications
-  * [Week 1]()
-  * [Week 2]()
-
-
-## Techtrack
-* [Frontend Applications](https://github.com/iSirThijs/frontend-applications)
-* **Functional Programming**
