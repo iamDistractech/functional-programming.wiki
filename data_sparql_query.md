@@ -1,4 +1,4 @@
-# Getting some data
+# Let's SPARQL
 We are gonna need some data to make the concept work. This page explains the SPARQL queries used.
 
 ## Main view
@@ -16,8 +16,9 @@ ORDER BY DESC(?creatorCount)
 ```
 
 ## Second View
-The second view uses a creator and counts its works, distributed against the categories these works are in. The following sparql query gets this data.
+The second view uses a creator and counts its works, distributed against the categories these works are in. This view is a bit more tricky due to some limitations in how SPARQL gets the data.
 
+Let's do the first try:
 ```
 SELECT ?catLabel (COUNT(?catLabel) as ?catAmount)
 WHERE {
@@ -54,10 +55,9 @@ WHERE {
 } GROUP BY ?catLabel
 ```
 
-This will return the labels of the main categories. This will be cleaned up and put in an array.
+This will return the labels of the main categories. This will be transformed and put in an array of URI's
 
-We can loop over the array and insert every main label into the query alongside the creator, get the counts of their children en sum this and put this into a new array.
-
+We can loop over the array and insert every URI into the query alongside the creator, get the counts of their children, sum this and put it into a new array.
 
 ```
 SELECT ?catLabel (COUNT(?catLabel) as ?catAmount)
@@ -73,7 +73,7 @@ WHERE {
   VALUES ?creator {# In the JS code, this line is changed with the creator at that time}
   
   # category
-  < # In the JS code, this line below is changed with a main category from the array > skos:narrower* ?cat .
+  < # In the JS code, this line below is changed with a main category URI from the array > skos:narrower* ?cat .
   ?obj edm:isRelatedTo ?cat .
   ?cat skos:prefLabel ?catLabel .
   
