@@ -21,7 +21,11 @@ All creators are seen as bubbles. The bigger the bubble, the more objects are ma
 
 *Optional ideas*
 - Avatars from real pictures
-- Split the avatars based on some data (gender, origin country etc.)
+- Split the avatars based on some data (gender, origin country etc.):
+  - Below some screens how this would work. There is a layer select, which groups the bubbles. When another layer is selected the bubbles rearrange in either separate groups or fall to the bottom. 
+
+![screen1](images/View1@3x.png)
+![screen2](images/View2@3x.png)
 
 
 ### Second view
