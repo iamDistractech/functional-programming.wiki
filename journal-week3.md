@@ -1,4 +1,4 @@
-# Week 1: Dawn of Functional Programming
+# Week 3: Dawn of Functional Programming
 ## Day 1 - Functional Programming introduction
 This day was the introduction of the new subject. I worked on the Initial Ideas for the concept and did some work for the SPARQL module I am working on.
 
