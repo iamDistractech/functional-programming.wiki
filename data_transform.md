@@ -74,7 +74,7 @@ If there are multiple values returned from the sparql query, it will be better t
 ### into a new map
 There is a better option to use instead of array's and objects. They are set and map. In this case with multiple data values, a new Map wil be made. 
 
-> Map has a few advantages over an object. First it's iterable, allowing us to use `forEach()` instead of `for .. in` loop. Second a map has more options for manipulation like `Map.has`, `Map.get`. And at last it remembers the insertion order. 
+> Map has a few advantages over an object. First it's iterable, allowing us to use `forEach()` instead of `for .. in` loop. Second a map has more options for manipulation like `Map.has`, `Map.get`. A map can only have unique key-value pairs and at last it remembers the insertion order. 
 
 Making a new map is almost the same as an object, only instead of using `Object.fromEntries(pairs)`, we'll use `new Map(pairs)`
 
