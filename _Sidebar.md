@@ -1,4 +1,4 @@
-
+# Contents
 ## Documentation 
 
 * [Concept: Whats the big idea?](https://github.com/iSirThijs/functional-programming/wiki/concept)
@@ -8,7 +8,8 @@
 ### Working with the data
 * [Data Play-doh](https://github.com/iSirThijs/functional-programming/wiki/data_transform)
 * [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)
-  
+### Visualizing the data
+* D3 shenanigans (coming soon)
 
 ## Background information
 * [Functional Programming](https://github.com/iSirThijs/functional-programming/wiki/about_functional_programing)
