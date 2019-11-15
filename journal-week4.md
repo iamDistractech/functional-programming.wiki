@@ -24,7 +24,7 @@ This day I finished the cleaning data functions and loaded the data into d3. Als
 
 Related page(s):
 * [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)
-
+* [D3 shenanigans](https://github.com/iSirThijs/functional-programming/wiki/data_d3)
 
 ## Day 5 - Assignment due date
 This day was the due date and I had the evaluation

@@ -9,7 +9,7 @@
 * [Data Play-doh](https://github.com/iSirThijs/functional-programming/wiki/data_transform)
 * [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)
 ### Visualizing the data
-* D3 shenanigans (coming soon)
+* [D3 shenanigans](https://github.com/iSirThijs/functional-programming/wiki/data_d3)
 
 ## Background information
 * [Functional Programming](https://github.com/iSirThijs/functional-programming/wiki/about_functional_programing)
