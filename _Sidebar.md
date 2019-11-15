@@ -7,7 +7,7 @@
 * [Let's SPARQL](https://github.com/iSirThijs/functional-programming/wiki/data_sparql_query)
 ### Working with the data
 * [Data Play-doh](https://github.com/iSirThijs/functional-programming/wiki/data_transform)
-* [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning.md)
+* [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)
   
 
 ## Background information
