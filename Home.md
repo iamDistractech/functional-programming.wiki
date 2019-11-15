@@ -22,4 +22,5 @@ The wiki contains documentation about how certain parts work, some background in
   
 
 ## Journal Functional Programming
-* [Week 3 - Dawn of functional programming](https://github.com/iSirThijs/functional-programming/wiki/journal-week1)
+* [Week 3 - Dawn of functional programming](https://github.com/iSirThijs/functional-programming/wiki/journal-week3)
+* [Week 4 - D3 strikes back](https://github.com/iSirThijs/functional-programming/wiki/journal-week4)

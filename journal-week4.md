@@ -1,4 +1,4 @@
-# Week 4: Dawn of Functional Programming
+# Week 4: D3 strikes back
 ## Day 1 - D3 introduction
 This day we had the introduction about D3 and some time to work on the our work. I've started on cleaning names of the creator. 
 

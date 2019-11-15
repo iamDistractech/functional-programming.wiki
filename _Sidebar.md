@@ -19,4 +19,4 @@
 
 ## Journal Functional Programming
 * [Week 3 - Dawn of functional programming](https://github.com/iSirThijs/functional-programming/wiki/journal-week3)
-* [Week 4 - ](https://github.com/iSirThijs/functional-programming/wiki/journal-week4)
+* [Week 4 - D3 strikes back](https://github.com/iSirThijs/functional-programming/wiki/journal-week4)
