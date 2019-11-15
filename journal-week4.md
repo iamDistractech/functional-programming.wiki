@@ -20,7 +20,7 @@ Related page(s):
 * [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)
 
 ## Day 4 - Concept evaluation, cleaning data, loading into D3
-This day I finished the cleaning data functions and loaded the data into d3.
+This day I finished the cleaning data functions and loaded the data into d3. Also had the concept evaluation with the client, which I think went very well. 
 
 Related page(s):
 * [That's some dirty data](https://github.com/iSirThijs/functional-programming/wiki/data_cleaning)

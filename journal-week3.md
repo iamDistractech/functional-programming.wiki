@@ -39,4 +39,10 @@ Related page(s):
 * [Functional Programming](https://github.com/iSirThijs/functional-programming/wiki/about_functional_programing)
 * [ES6 modules](https://github.com/iSirThijs/functional-programming/wiki/esm_modules)
 
-## Day 5
+## Day 5 - Summative evaluation
+On this day we had a summative evaluation getting feedback on the work. 
+
+The feedback I got:
+* Wiki needs a better structuring
+* More on functional programming
+* Still need to clean data
